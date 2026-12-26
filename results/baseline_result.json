@@ -1,0 +1,172 @@
+{
+  "challenge": "#62 \u2013 ML Summer School 2026 (Amazon)",
+  "domain": "Domain 1 \u2013 AI & Data Intelligence",
+  "student_name": "Janavarshini A",
+  "register_number": "7376252AL142",
+  "timestamp": "2026-12-26T18:04:49",
+  "score": 10,
+  "total": 15,
+  "percentage": 66.7,
+  "readiness": "Moderate baseline readiness",
+  "section_breakdown": {
+    "Python Programming Basics": {
+      "correct": 1,
+      "total": 3
+    },
+    "Variables and Data Types": {
+      "correct": 3,
+      "total": 3
+    },
+    "Conditions and Loops": {
+      "correct": 3,
+      "total": 3
+    },
+    "Logical Thinking": {
+      "correct": 2,
+      "total": 3
+    },
+    "Basic Data Literacy & Datasets": {
+      "correct": 1,
+      "total": 3
+    }
+  },
+  "answers": [
+    {
+      "id": "Q1",
+      "section": "Python Programming Basics",
+      "chosen": "A",
+      "correct": "B",
+      "is_correct": false
+    },
+    {
+      "id": "Q2",
+      "section": "Python Programming Basics",
+      "chosen": "A",
+      "correct": "B",
+      "is_correct": false
+    },
+    {
+      "id": "Q3",
+      "section": "Python Programming Basics",
+      "chosen": "C",
+      "correct": "C",
+      "is_correct": true
+    },
+    {
+      "id": "Q4",
+      "section": "Variables and Data Types",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q5",
+      "section": "Variables and Data Types",
+      "chosen": "C",
+      "correct": "C",
+      "is_correct": true
+    },
+    {
+      "id": "Q6",
+      "section": "Variables and Data Types",
+      "chosen": "C",
+      "correct": "C",
+      "is_correct": true
+    },
+    {
+      "id": "Q7",
+      "section": "Conditions and Loops",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q8",
+      "section": "Conditions and Loops",
+      "chosen": "A",
+      "correct": "A",
+      "is_correct": true
+    },
+    {
+      "id": "Q9",
+      "section": "Conditions and Loops",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q10",
+      "section": "Logical Thinking",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q11",
+      "section": "Logical Thinking",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q12",
+      "section": "Logical Thinking",
+      "chosen": "C",
+      "correct": "B",
+      "is_correct": false
+    },
+    {
+      "id": "Q13",
+      "section": "Basic Data Literacy & Datasets",
+      "chosen": "C",
+      "correct": "B",
+      "is_correct": false
+    },
+    {
+      "id": "Q14",
+      "section": "Basic Data Literacy & Datasets",
+      "chosen": "B",
+      "correct": "B",
+      "is_correct": true
+    },
+    {
+      "id": "Q15",
+      "section": "Basic Data Literacy & Datasets",
+      "chosen": "A",
+      "correct": "B",
+      "is_correct": false
+    }
+  ],
+  "review_notes": [
+    {
+      "id": "Q1",
+      "chosen": "A",
+      "correct": "B",
+      "note": "print() is Python's built-in function to display text or values on screen."
+    },
+    {
+      "id": "Q2",
+      "chosen": "A",
+      "correct": "B",
+      "note": "Python uses # for single-line comments."
+    },
+    {
+      "id": "Q12",
+      "chosen": "C",
+      "correct": "B",
+      "note": "`and` is True only when BOTH sides are True."
+    },
+    {
+      "id": "Q13",
+      "chosen": "C",
+      "correct": "B",
+      "note": "(10 + 20 + 30 + 40 + 50) / 5 = 150 / 5 = 30."
+    },
+    {
+      "id": "Q15",
+      "chosen": "A",
+      "correct": "B",
+      "note": "Blank or empty entries in a dataset are called missing values."
+    }
+  ]
+}
